@@ -2,11 +2,11 @@ The Physics in Motion web application is hosted on a Digitalocean server. The sp
 
 1. Operating System: Ubuntu 18.04 x64
 2. System Specifications: 
-   a. Memory: 4 GB 
-   b. vCPUs: 2 vCPUs
-   c. SSD Disk: 80 GB
-   d. Transfer: 4 TB
-   e. Price: $20 a month
+a. a. a. Memory: 4 GB 
+1. 1. b. vCPUs: 2 vCPUs
+1. 1. c. SSD Disk: 80 GB
+1. 1. d. Transfer: 4 TB
+1. 1. e. Price: $20 a month
 3. No backup or block storage added
 4. Datacenter Region: Toronto 1
 5. Additional Options: Private Networking, IPv6, and Monitoring are enabled
