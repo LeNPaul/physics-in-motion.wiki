@@ -11,3 +11,7 @@ Initial server setup based on [Digitalocean best practices for Ubuntu 18.04](htt
 ## Mongodb
 
 Set up using [Digitalocean's tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-18-04).
+
+## Nodejs
+
+Set up Node.js using [Digitalocean's turotial](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-18-04).
