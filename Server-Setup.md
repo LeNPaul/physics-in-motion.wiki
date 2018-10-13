@@ -1,9 +1,15 @@
-The Physics in Motion web application is hosted on a Digitalocean server. The specifications and configurations for the current server as follows:
+The Physics in Motion web application is hosted on a Digitalocean server. The specifications and configurations for [creating the current server](https://www.digitalocean.com/docs/droplets/how-to/create/) as follows:
 
 1. Operating System: Ubuntu 18.04 x64
-2. System Specifications: 4 GB, 2 vCPUs, 80 GB, 4 TB, $20 a month
-3. Toronto 1
-4. Private Networking, IPv6, Monitoring are enabled
+2. System Specifications: 
+   a. Memory: 4 GB 
+   b. vCPUs: 2 vCPUs
+   c. SSD Disk: 80 GB
+   d. Transfer: 4 TB
+   e. Price: $20 a month
+3. No backup or block storage added
+4. Datacenter Region: Toronto 1
+5. Additional Options: Private Networking, IPv6, and Monitoring are enabled
 
 Initial server setup based on [Digitalocean best practices for Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-18-04).
 
