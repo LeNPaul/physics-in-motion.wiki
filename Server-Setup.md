@@ -8,3 +8,6 @@ The Physics in Motion web application is hosted on a Digitalocean server. The sp
 
 Initial server setup based on [Digitalocean best practices for Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-18-04).
 
+## Mongodb
+
+Set up using [Digitalocean's tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-18-04).
