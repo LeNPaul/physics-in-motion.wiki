@@ -4,3 +4,7 @@ Development workflow is as follows:
 2. Do testing
 3. Commit, merge branch to master, and push to git repository on GitHub
 4. Pull to production environment
+
+Development and testing should be done on a local machine, while production is hosted on an Ubuntu machine.
+
+The master branch is for production, and the development branch is for development.
