@@ -30,10 +30,6 @@
 * MathJax
 * Gulp
 
-## Development workflow
-
-This repository contains the code that is used in the current Physics in Motion website.
-
 ## Server Setup
 
 The Physics in Motion web application is hosted on a Digitalocean server. The specifications and configurations for [creating the current server](https://www.digitalocean.com/docs/droplets/how-to/create/) as follows:
