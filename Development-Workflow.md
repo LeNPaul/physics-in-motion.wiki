@@ -1,3 +1,7 @@
+## Development workflow
+
+This repository contains the code that is used in the current Physics in Motion website.
+
 Development workflow is as follows:
 
 1. Develop on development/testing environment in a separate branch
