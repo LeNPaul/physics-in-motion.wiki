@@ -10,3 +10,5 @@ The development workflow is as follows:
 Development and testing should be done on a local machine, while production is hosted on an Ubuntu machine.
 
 The master branch is for production, and the development branch is for development.
+
+All commits should have a reference to an issue that is being worked on. When a commit closes an issue, [include the appropriate keyword in the commit message](https://help.github.com/en/articles/closing-issues-using-keywords).
