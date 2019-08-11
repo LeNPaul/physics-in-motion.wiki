@@ -1,5 +1,7 @@
 This repository contains the code that is used in the current Physics in Motion website.
 
+## Git Workflow
+
 The development workflow is as follows:
 
 1. Develop on development/testing environment in a separate branch
@@ -12,3 +14,7 @@ Development and testing should be done on a local machine, while production is h
 The master branch is for production, and the development branch is for development.
 
 All commits should have a reference to an issue that is being worked on. When a commit closes an issue, [include the appropriate keyword in the commit message](https://help.github.com/en/articles/closing-issues-using-keywords).
+
+## Coding Best Practices
+
+1. Use single quotations in JavaScript code, and double quotations in HTML code.
