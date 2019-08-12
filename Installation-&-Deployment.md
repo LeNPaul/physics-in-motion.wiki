@@ -1,8 +1,9 @@
 ## Table of Contents
 
 1. [Installation](#installation)
-2. [Deployment](#deployment)
-3. [Technology Stack]()
+2. [Production Deployment]()
+3. [Deployment](#deployment)
+4. [Technology Stack]()
 
 ## Installation
 
@@ -11,6 +12,12 @@
 3. Install bower dependencies `bower install`
 4. Start up the server: `npm start`
 5. View in browser at http://localhost:8080
+
+## Production Deployment
+
+1. From the working directory, build the production code: `gulp build`
+
+2. Change into the `dist` directory, and start the application: `pm2 start bin/www --name PhysicsInMotion`
 
 ## Deployment
 
