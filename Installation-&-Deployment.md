@@ -1,11 +1,10 @@
 ## Table of Contents
 
-1. [Installation](#installation)
+1. [Installation for Development](#installation-for-development)
 2. [Production Deployment](#production-deployment)
-3. [Deployment](#deployment)
-4. [Technology Stack](#technology-stack)
+3. [Technology Stack](#technology-stack)
 
-## Installation
+## Installation for Development
 
 1. Download the repository
 2. Install npm modules: `npm install`
@@ -19,14 +18,6 @@
 
 2. Change into the `dist` directory, and start the application: `pm2 start bin/www --name PhysicsInMotion`
 
-## Deployment
-
-* Currently deployed on a Digital Ocean Droplet.
-
-* Web server is handled by nginx, with certificates from Let's Encrypt.
-
-* pm2 is used to deploy the node.js application and ensure that the application is running on the server.
-
 ## Technology Stack
 
 * MongoDB
@@ -39,7 +30,7 @@
 
 ## Server Setup
 
-The Physics in Motion web application is hosted on a Digitalocean server. The specifications and configurations for [creating the current server](https://www.digitalocean.com/docs/droplets/how-to/create/) as follows:
+The Physics in Motion web application is hosted on a DigitalOcean Droplet server. The specifications and configurations for [creating the current server](https://www.digitalocean.com/docs/droplets/how-to/create/) as follows:
 
 1. Operating System: Ubuntu 18.04 x64
 2. System Specifications: Memory: 4 GB, vCPUs: 2 vCPUs, SSD Disk: 80 GB, Transfer: 4 TB, Price: $20 a month
@@ -48,6 +39,8 @@ The Physics in Motion web application is hosted on a Digitalocean server. The sp
 5. Additional Options: Private Networking, IPv6, and Monitoring are enabled
 
 Initial server setup based on [Digitalocean best practices for Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-18-04).
+
+The web server is handled by nginx, with certificates from Let's Encrypt, and pm2 is used to deploy the Node.js application and ensure that the application is running on the server.
 
 ## Mongodb
 
