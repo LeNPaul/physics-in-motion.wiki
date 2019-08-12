@@ -1,9 +1,9 @@
 ## Table of Contents
 
 1. [Installation](#installation)
-2. [Production Deployment]()
+2. [Production Deployment](#production-deployment)
 3. [Deployment](#deployment)
-4. [Technology Stack]()
+4. [Technology Stack](#technology-stack)
 
 ## Installation
 
