@@ -1,15 +1,21 @@
 ## Table of Contents
 
 1. [Installation for Development](#installation-for-development)
+
 2. [Production Deployment](#production-deployment)
+
 3. [Technology Stack](#technology-stack)
 
 ## Installation for Development
 
 1. Download the repository
+
 2. Install npm modules: `npm install`
+
 3. Install bower dependencies `bower install`
+
 4. Start up the server: `npm start`
+
 5. View in browser at http://localhost:8080
 
 ## Production Deployment
